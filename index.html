@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Chat AI</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body {
+      background: #111;
+      color: white;
+      font-family: Arial;
+      text-align: center;
+      padding: 20px;
+    }
+    h1 { margin-top: 50px; }
+    input {
+      padding: 14px;
+      width: 75%;
+      border-radius: 10px;
+    }
+    button {
+      padding: 14px;
+      background: white;
+      border: 0;
+      border-radius: 10px;
+    }
+    #reply { margin-top: 25px; }
+  </style>
+</head>
+<body>
+  <h1>🤖 My Chat</h1>
+  <p>Your Personal AI Assistant</p>
+  <input id="msg" placeholder="Ask me anything...">
+  <button onclick="send()">Send</button>
+  <div id="reply"></div>
+
+  <script>
+    function send() {
+      const msg = document.getElementById("msg").value;
+      if (!msg.trim()) return;
+      document.getElementById("reply").innerText =
+        "You: " + msg + "\nMy Chat: Hello! Welcome to My Chat AI.";
+    }
+  </script>
+</body>
+</html>
